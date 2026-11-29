@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aayushi Kashyap — Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --burgundy: #722F3E;
+      --burgundy-deep: #51212E;
+      --burgundy-soft: #8C4B59;
+      --beige-border: #D8C8B6;
+      --beige-surface: #E9DDCE;
+      --beige-tint: #F3EBE1;
+      --ivory: #FAF8F4;
+      --white: #FFFFFF;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--ivory);
+      color: var(--burgundy-deep);
+      line-height: 1.55;
+      padding: 36px 20px;
+    }
+
+    .toolbar {
+      max-width: 840px;
+      margin: 0 auto 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 20px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid var(--beige-border);
+      background-color: var(--white);
+      color: var(--burgundy-deep);
+    }
+
+    .btn-primary {
+      background-color: var(--burgundy);
+      border-color: var(--burgundy);
+      color: var(--ivory);
+    }
+
+    .sheet {
+      max-width: 840px;
+      margin: 0 auto;
+      background-color: var(--white);
+      border: 1px solid var(--beige-border);
+      border-radius: 16px;
+      padding: 48px 52px;
+      box-shadow: 0 18px 40px rgba(81, 33, 46, 0.08);
+    }
+
+    .resume-header {
+      border-bottom: 2px solid var(--burgundy);
+      padding-bottom: 20px;
+      margin-bottom: 26px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+    }
+
+    h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 2.6rem;
+      line-height: 1.05;
+      color: var(--burgundy-deep);
+    }
+
+    .headline {
+      color: var(--burgundy);
+      font-weight: 600;
+      font-size: 0.98rem;
+      margin-top: 6px;
+    }
+
+    .contact-list {
+      text-align: right;
+      font-size: 0.86rem;
+      color: var(--burgundy-soft);
+      line-height: 1.7;
+    }
+
+    .resume-section {
+      margin-bottom: 24px;
+    }
+
+    .resume-section h2 {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--burgundy);
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--beige-surface);
+      margin-bottom: 12px;
+    }
+
+    .summary {
+      font-size: 0.94rem;
+      color: var(--burgundy-deep);
+    }
+
+    .edu-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .edu-row strong {
+      font-size: 1rem;
+      color: var(--burgundy-deep);
+    }
+
+    .edu-meta {
+      color: var(--burgundy-soft);
+      font-size: 0.9rem;
+    }
+
+    .skills-table {
+      display: grid;
+      gap: 8px;
+      font-size: 0.92rem;
+    }
+
+    .skills-table div strong {
+      color: var(--burgundy);
+      display: inline-block;
+      min-width: 128px;
+    }
+
+    .project-item {
+      margin-bottom: 14px;
+    }
+
+    .project-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .project-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 4px;
+    }
+
+    .project-head strong {
+      font-size: 0.98rem;
+      color: var(--burgundy-deep);
+    }
+
+    .project-head span {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      color: var(--burgundy-soft);
+    }
+
+    .project-item p {
+      font-size: 0.9rem;
+      color: var(--burgundy-soft);
+    }
+
+    @media print {
+      body {
+        background-color: var(--white);
+        padding: 0;
+      }
+
+      .toolbar {
+        display: none;
+      }
+
+      .sheet {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html" class="btn">&larr; Back to Portfolio</a>
+    <button type="button" class="btn btn-primary" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <main class="sheet">
+    <header class="resume-header">
+      <div>
+        <h1>Aayushi Kashyap</h1>
+        <p class="headline">Aspiring Software Engineer | Full-Stack Developer | Problem Solver</p>
+      </div>
+      <div class="contact-list">
+        <div>Greater Noida, India</div>
+        <div>github.com/aayushi-kashyap</div>
+        <div>linkedin.com/in/aayushi-kashyap</div>
+      </div>
+    </header>
+
+    <section class="resume-section">
+      <h2>Profile Summary</h2>
+      <p class="summary">
+        Computer Science and Engineering undergraduate (Class of 2028, CGPA 8.76) passionate about Software Development and Full-Stack Web Engineering using the MERN stack. Strengthening algorithmic problem-solving foundations in Python (DSA) while building practical applications across web technologies and Natural Language Processing.
+      </p>
+    </section>
+
+    <section class="resume-section">
+      <h2>Education</h2>
+      <div class="edu-row">
+        <div>
+          <strong>B.Tech — Computer Science and Engineering</strong>
+          <div class="edu-meta">Galgotias University, Greater Noida</div>
+        </div>
+        <div style="text-align: right;">
+          <strong>CGPA: 8.76</strong>
+          <div class="edu-meta">2024 – 2028</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="resume-section">
+      <h2>Technical Skills</h2>
+      <div class="skills-table">
+        <div><strong>Programming:</strong> Python (DSA), Java, JavaScript</div>
+        <div><strong>Frontend:</strong> HTML5, CSS3, React.js</div>
+        <div><strong>Backend:</strong> Node.js, Express.js</div>
+        <div><strong>Databases:</strong> MySQL, PostgreSQL, MongoDB</div>
+        <div><strong>Tools:</strong> Git, GitHub, VS Code, Postman</div>
+        <div><strong>Interests:</strong> Web Development, Artificial Intelligence, Problem Solving, DSA</div>
+      </div>
+    </section>
+
+    <section class="resume-section">
+      <h2>Projects</h2>
+      <div class="project-item">
+        <div class="project-head">
+          <strong>G-CIRCLE / CampusConnect</strong>
+          <span>React.js · Node.js · Express.js · MongoDB</span>
+        </div>
+        <p>University collaboration platform enabling students to discover projects, connect with teammates holding complementary skills, and form balanced project teams.</p>
+      </div>
+
+      <div class="project-item">
+        <div class="project-head">
+          <strong>EmotioScope</strong>
+          <span>Python · NLP · Sentiment Analysis</span>
+        </div>
+        <p>Advanced NLP-based sentiment intelligence system built to detect nuanced emotions, overall sentiment, sarcasm, and toxic language in user text.</p>
+      </div>
+
+      <div class="project-item">
+        <div class="project-head">
+          <strong>SheCycle</strong>
+          <span>React.js · Node.js · MongoDB</span>
+        </div>
+        <p>Smart period tracking application concept focused on cycle prediction, daily mood tracking, and personalized wellness insights.</p>
+      </div>
+
+      <div class="project-item">
+        <div class="project-head">
+          <strong>Attendance Management System</strong>
+          <span>Java · MySQL · SQL</span>
+        </div>
+        <p>Structured attendance management application utilizing Java and a relational MySQL backend to record, query, and audit student attendance.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

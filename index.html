@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Aayushi Kashyap — B.Tech CSE student at Galgotias University, aspiring Software Engineer, MERN Stack Developer, and Python DSA problem solver." />
+  <title>Aayushi Kashyap — Software Engineer &amp; Full-Stack Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ===================================================================
+       Navigation Bar
+       =================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Aayushi Kashyap home">
+        <span class="brand-mark" aria-hidden="true">AK</span>
+        <span class="brand-name">Aayushi Kashyap</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home" class="nav-link is-active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="resume.html" target="_blank" rel="noopener" class="nav-cta">Resume</a>
+        <button
+          type="button"
+          class="mobile-toggle"
+          id="mobile-toggle"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Toggle navigation menu"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =================================================================
+         A. HOME / HERO SECTION
+         ================================================================= -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="hero-badge-dot" aria-hidden="true"></span>
+            B.Tech CSE '28 · Galgotias University, Greater Noida
+          </div>
+
+          <h1 class="hero-name">
+            Aayushi <span>Kashyap</span>
+          </h1>
+
+          <p class="hero-headline">
+            <span>Aspiring Software Engineer</span>
+            <span class="headline-sep" aria-hidden="true">|</span>
+            <span>Full-Stack Developer</span>
+            <span class="headline-sep" aria-hidden="true">|</span>
+            <span>Problem Solver</span>
+          </p>
+
+          <p class="hero-intro">
+            Hi, I'm Aayushi Kashyap — a Computer Science Engineering student, aspiring software developer, and passionate problem solver who loves transforming ideas into meaningful digital experiences. Currently, I'm strengthening my foundations in Data Structures and Algorithms with Python while building real-world applications using the MERN stack.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+
+            <button type="button" class="btn btn-secondary" id="download-resume-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </button>
+          </div>
+
+          <div class="hero-socials">
+            <span class="social-label">Connect</span>
+            <a
+              href="https://github.com/aayushi-kashyap"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              aria-label="GitHub profile"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/aayushi-kashyap"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              aria-label="LinkedIn profile"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Visual Composition -->
+        <aside class="hero-visual reveal" aria-label="Engineering profile snapshot">
+          <div class="visual-frame">
+            <div class="visual-backdrop-card" aria-hidden="true"></div>
+
+            <div class="profile-card">
+              <div class="profile-card-top">
+                <div class="monogram-emblem">
+                  <div class="monogram-circle" aria-hidden="true">AK</div>
+                  <div class="monogram-meta">
+                    <strong>Aayushi Kashyap</strong>
+                    <span>B.Tech CSE · Class of 2028</span>
+                  </div>
+                </div>
+                <span class="status-pill">Open to Build</span>
+              </div>
+
+              <div class="profile-spec-list">
+                <div class="spec-row">
+                  <span class="spec-key">Primary Stack</span>
+                  <span class="spec-val">MERN Full-Stack</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-key">DSA Language</span>
+                  <span class="spec-val">Python</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-key">Focus Areas</span>
+                  <span class="spec-val">Web Apps · AI &amp; NLP</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-key">Institution</span>
+                  <span class="spec-val">Galgotias University</span>
+                </div>
+              </div>
+
+              <div class="profile-card-footer">
+                <div class="metric-chip">
+                  <span class="metric-chip-val">8.76</span>
+                  <span class="metric-chip-label">Current CGPA</span>
+                </div>
+                <div class="metric-chip">
+                  <span class="metric-chip-val">4+</span>
+                  <span class="metric-chip-label">Featured Projects</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         B. ABOUT ME SECTION
+         ================================================================= -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">About Me</span>
+          <h2 class="section-title">Engineering with curiosity, clarity, and purpose.</h2>
+          <p class="section-subtitle">
+            Bridging strong computer science fundamentals with thoughtful full-stack product development.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-story reveal">
+            <p>
+              I'm a Computer Science and Engineering undergraduate at Galgotias University, Greater Noida, driven by a deep curiosity for how software systems work beneath the surface and how thoughtful interfaces make technology feel effortless.
+            </p>
+            <p>
+              My journey in software development centers on writing clean, reliable code and building real-world applications that solve tangible problems — whether that means connecting university students to collaborate on campus ideas or applying Natural Language Processing to understand human emotion in text.
+            </p>
+            <p>
+              Alongside developing full-stack web applications with the MERN stack, I actively sharpen my algorithmic thinking through Data Structures and Algorithms in Python and explore the evolving intersection of Artificial Intelligence and modern web engineering.
+            </p>
+
+            <blockquote class="about-quote">
+              "I enjoy exploring web technologies, solving challenging problems, and building projects that combine creativity with technology."
+            </blockquote>
+          </article>
+
+          <div class="pillars-grid reveal">
+            <div class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <h3>Full-Stack Craft</h3>
+              <p>Designing responsive React frontends backed by structured Node.js, Express, and database architectures.</p>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"></circle>
+                  <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                  <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+              </div>
+              <h3>Problem Solving</h3>
+              <p>Strengthening core logic, time-space optimization, and algorithmic fluency through Python DSA.</p>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4Z"></path>
+                  <path d="M16 14a4 4 0 0 1 4 4v2H4v-2a4 4 0 0 1 4-4Z"></path>
+                </svg>
+              </div>
+              <h3>Human-Centered Products</h3>
+              <p>Turning everyday student and wellness challenges into intuitive, accessible digital experiences.</p>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3v3"></path>
+                  <path d="M18.36 5.64l-2.12 2.12"></path>
+                  <path d="M21 12h-3"></path>
+                  <path d="M5.64 5.64l2.12 2.12"></path>
+                  <path d="M3 12h3"></path>
+                  <circle cx="12" cy="13" r="4"></circle>
+                  <path d="M9 21h6"></path>
+                </svg>
+              </div>
+              <h3>AI &amp; Continuous Learning</h3>
+              <p>Exploring NLP, sentiment intelligence, and emerging technologies with a steady growth mindset.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         C. EDUCATION SECTION
+         ================================================================= -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Education</span>
+          <h2 class="section-title">Academic foundation in Computer Science.</h2>
+          <p class="section-subtitle">
+            Building theoretical depth alongside hands-on software engineering practice.
+          </p>
+        </div>
+
+        <div class="education-timeline reveal">
+          <article class="edu-card">
+            <span class="edu-marker" aria-hidden="true"></span>
+
+            <div class="edu-top">
+              <div>
+                <span class="edu-period">2024 – 2028</span>
+                <h3 class="edu-degree">B.Tech — Computer Science and Engineering</h3>
+                <p class="edu-university">Galgotias University, Greater Noida</p>
+              </div>
+
+              <div class="edu-cgpa-box" aria-label="CGPA 8.76">
+                <span class="edu-cgpa-label">CGPA</span>
+                <span class="edu-cgpa-value">8.76</span>
+              </div>
+            </div>
+
+            <p class="edu-desc">
+              Pursuing an undergraduate degree in Computer Science and Engineering with a focus on algorithmic problem solving, full-stack web architecture, relational &amp; NoSQL databases, and applied Artificial Intelligence.
+            </p>
+
+            <p class="edu-coursework-label">Core Academic &amp; Technical Focus</p>
+            <div class="tag-row">
+              <span class="tag-pill">Data Structures &amp; Algorithms</span>
+              <span class="tag-pill">Object-Oriented Programming</span>
+              <span class="tag-pill">Database Management Systems</span>
+              <span class="tag-pill">Full-Stack Web Development</span>
+              <span class="tag-pill">Artificial Intelligence &amp; NLP</span>
+              <span class="tag-pill">Software Engineering</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         D. TECHNICAL SKILLS SECTION
+         ================================================================= -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Technical Skills</span>
+          <h2 class="section-title">Tools and technologies I build with.</h2>
+          <p class="section-subtitle">
+            A focused toolkit spanning core programming languages, the MERN stack, relational and document databases, and modern developer workflows.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming -->
+          <article class="skill-card skill-card-focus reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                  <path d="M8 10l-2 2 2 2"></path>
+                  <path d="M16 10l2 2-2 2"></path>
+                  <line x1="13" y1="9" x2="11" y2="15"></line>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-card-title">Programming</h3>
+                <p class="skill-card-note">Core logic &amp; DSA foundation</p>
+              </div>
+            </div>
+            <div class="skill-badges">
+              <span class="skill-badge">Python (DSA)</span>
+              <span class="skill-badge">Java</span>
+              <span class="skill-badge">JavaScript</span>
+            </div>
+          </article>
+
+          <!-- Frontend -->
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                  <line x1="3" y1="9" x2="21" y2="9"></line>
+                  <line x1="9" y1="21" x2="9" y2="9"></line>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-card-title">Frontend</h3>
+                <p class="skill-card-note">Responsive &amp; component-driven UI</p>
+              </div>
+            </div>
+            <div class="skill-badges">
+              <span class="skill-badge">HTML5</span>
+              <span class="skill-badge">CSS3</span>
+              <span class="skill-badge">React.js</span>
+            </div>
+          </article>
+
+          <!-- Backend -->
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="7" rx="2"></rect>
+                  <rect x="2" y="14" width="20" height="7" rx="2"></rect>
+                  <line x1="6" y1="6.5" x2="6.01" y2="6.5"></line>
+                  <line x1="6" y1="17.5" x2="6.01" y2="17.5"></line>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-card-title">Backend</h3>
+                <p class="skill-card-note">APIs &amp; server-side architecture</p>
+              </div>
+            </div>
+            <div class="skill-badges">
+              <span class="skill-badge">Node.js</span>
+              <span class="skill-badge">Express.js</span>
+            </div>
+          </article>
+
+          <!-- Database -->
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-card-title">Database</h3>
+                <p class="skill-card-note">Relational &amp; NoSQL data modeling</p>
+              </div>
+            </div>
+            <div class="skill-badges">
+              <span class="skill-badge">MySQL</span>
+              <span class="skill-badge">PostgreSQL</span>
+              <span class="skill-badge">MongoDB</span>
+            </div>
+          </article>
+
+          <!-- Tools -->
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-card-title">Tools</h3>
+                <p class="skill-card-note">Version control &amp; API testing</p>
+              </div>
+            </div>
+            <div class="skill-badges">
+              <span class="skill-badge">Git</span>
+              <span class="skill-badge">GitHub</span>
+              <span class="skill-badge">VS Code</span>
+              <span class="skill-badge">Postman</span>
+            </div>
+          </article>
+
+          <!-- Career Focus Summary Card -->
+          <article class="skill-card skill-card-focus reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-card-title">Core Interests</h3>
+                <p class="skill-card-note">Where I focus my curiosity</p>
+              </div>
+            </div>
+            <div class="skill-badges">
+              <span class="skill-badge">MERN Stack</span>
+              <span class="skill-badge">Full-Stack Web</span>
+              <span class="skill-badge">Artificial Intelligence</span>
+              <span class="skill-badge">Algorithms</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         E. PROJECTS SECTION
+         ================================================================= -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="projects-toolbar reveal">
+          <div class="section-header">
+            <span class="section-eyebrow">Selected Projects</span>
+            <h2 class="section-title">Products built to solve real problems.</h2>
+            <p class="section-subtitle">
+              From campus collaboration platforms and NLP emotion intelligence to personal health concepts and database-backed software.
+            </p>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="fullstack">Full-Stack</button>
+            <button type="button" class="filter-btn" data-filter="ai">AI &amp; NLP</button>
+            <button type="button" class="filter-btn" data-filter="software">Core Software</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: G-CIRCLE / CampusConnect -->
+          <article class="project-card reveal" data-category="fullstack">
+            <div>
+              <div class="project-meta">
+                <span class="project-index">01 / FEATURED</span>
+                <span class="project-category">Full-Stack Platform</span>
+              </div>
+              <h3 class="project-title">G-CIRCLE / CampusConnect</h3>
+              <p class="project-summary">
+                A university collaboration platform that helps students discover projects, find teammates with complementary skills, and build teams.
+              </p>
+              <ul class="project-highlights">
+                <li>Skill-based teammate matching across campus departments</li>
+                <li>Structured project discovery board with role requirements</li>
+                <li>Collaborative team-building workflow for hackathons &amp; coursework</li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="project-stack" aria-label="Technologies used">
+                <span class="stack-pill">React.js</span>
+                <span class="stack-pill">Node.js</span>
+                <span class="stack-pill">Express.js</span>
+                <span class="stack-pill">MongoDB</span>
+              </div>
+
+              <div class="project-footer">
+                <button type="button" class="btn btn-ghost project-detail-btn" data-project="gcircle">
+                  Case Study
+                </button>
+                <div class="project-links">
+                  <a href="https://github.com/aayushi-kashyap" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="G-CIRCLE source code on GitHub">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                    </svg>
+                    <span>Code</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: EmotioScope -->
+          <article class="project-card reveal" data-category="ai">
+            <div>
+              <div class="project-meta">
+                <span class="project-index">02 / AI &amp; NLP</span>
+                <span class="project-category">Natural Language Processing</span>
+              </div>
+              <h3 class="project-title">EmotioScope</h3>
+              <p class="project-summary">
+                An advanced sentiment analysis project focused on understanding emotions, sentiment, sarcasm, and toxic language using NLP.
+              </p>
+              <ul class="project-highlights">
+                <li>Multi-dimensional text classification beyond simple polarity</li>
+                <li>Sarcasm cues and toxic language moderation detection</li>
+                <li>Clean Python NLP preprocessing and evaluation pipeline</li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="project-stack" aria-label="Technologies used">
+                <span class="stack-pill">Python</span>
+                <span class="stack-pill">NLP</span>
+                <span class="stack-pill">Sentiment Analysis</span>
+                <span class="stack-pill">JavaScript</span>
+              </div>
+
+              <div class="project-footer">
+                <button type="button" class="btn btn-ghost project-detail-btn" data-project="emotioscope">
+                  Case Study
+                </button>
+                <div class="project-links">
+                  <a href="https://github.com/aayushi-kashyap" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="EmotioScope source code on GitHub">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                    </svg>
+                    <span>Code</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: SheCycle -->
+          <article class="project-card reveal" data-category="fullstack">
+            <div>
+              <div class="project-meta">
+                <span class="project-index">03 / PRODUCT CONCEPT</span>
+                <span class="project-category">HealthTech · Web App</span>
+              </div>
+              <h3 class="project-title">SheCycle</h3>
+              <p class="project-summary">
+                A smart period tracking application concept focused on cycle prediction, mood tracking, and personalized wellness insights.
+              </p>
+              <ul class="project-highlights">
+                <li>Adaptive cycle window &amp; symptom pattern forecasting</li>
+                <li>Daily mood journaling with calm, empathetic UI design</li>
+                <li>Personalized phase-aware insights and health reminders</li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="project-stack" aria-label="Technologies used">
+                <span class="stack-pill">React.js</span>
+                <span class="stack-pill">Node.js</span>
+                <span class="stack-pill">MongoDB</span>
+                <span class="stack-pill">CSS3</span>
+              </div>
+
+              <div class="project-footer">
+                <button type="button" class="btn btn-ghost project-detail-btn" data-project="shecycle">
+                  Case Study
+                </button>
+                <div class="project-links">
+                  <a href="https://github.com/aayushi-kashyap" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="SheCycle source code on GitHub">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                    </svg>
+                    <span>Code</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Attendance Management System -->
+          <article class="project-card reveal" data-category="software">
+            <div>
+              <div class="project-meta">
+                <span class="project-index">04 / CORE SOFTWARE</span>
+                <span class="project-category">Java &amp; Relational DB</span>
+              </div>
+              <h3 class="project-title">Attendance Management System</h3>
+              <p class="project-summary">
+                A Java and MySQL-based attendance management application built to streamline classroom record-keeping, queries, and reporting.
+              </p>
+              <ul class="project-highlights">
+                <li>Normalized MySQL schema for students, courses, and sessions</li>
+                <li>Role-oriented workflows for marking and auditing attendance</li>
+                <li>Fast subject-wise attendance summaries and threshold alerts</li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="project-stack" aria-label="Technologies used">
+                <span class="stack-pill">Java</span>
+                <span class="stack-pill">MySQL</span>
+                <span class="stack-pill">OOP</span>
+                <span class="stack-pill">SQL</span>
+              </div>
+
+              <div class="project-footer">
+                <button type="button" class="btn btn-ghost project-detail-btn" data-project="attendance">
+                  Case Study
+                </button>
+                <div class="project-links">
+                  <a href="https://github.com/aayushi-kashyap" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="Attendance Management System source code on GitHub">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                    </svg>
+                    <span>Code</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         F. CONTACT SECTION
+         ================================================================= -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div>
+            <span class="contact-eyebrow">Get In Touch</span>
+            <h2 class="contact-title">Let's build something meaningful together.</h2>
+            <p class="contact-copy">
+              I'm always excited to connect with fellow developers, mentors, and engineering teams — whether it's about full-stack projects, internships, hackathons, or algorithmic problem solving.
+            </p>
+
+            <div class="contact-methods">
+              <button type="button" class="contact-pill" id="copy-email-btn" data-email="aayushi.kashyap@example.com">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span id="copy-email-text">Copy Email</span>
+              </button>
+
+              <a href="https://github.com/aayushi-kashyap" target="_blank" rel="noopener noreferrer" class="contact-pill">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                </svg>
+                <span>GitHub</span>
+              </a>
+
+              <a href="https://www.linkedin.com/in/aayushi-kashyap" target="_blank" rel="noopener noreferrer" class="contact-pill">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-field">
+              <label for="contact-name">Your Name</label>
+              <input type="text" id="contact-name" name="name" placeholder="e.g., Rohan Verma" required />
+            </div>
+
+            <div class="form-field">
+              <label for="contact-email">Email Address</label>
+              <input type="email" id="contact-email" name="email" placeholder="you@domain.com" required />
+            </div>
+
+            <div class="form-field">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" placeholder="Tell me about a project, opportunity, or idea..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================
+       Footer
+       =================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Aayushi Kashyap. Crafted with clarity &amp; purpose.</p>
+      <div class="footer-links">
+        <a href="#home">Top</a>
+        <a href="#projects">Projects</a>
+        <a href="resume.html" target="_blank" rel="noopener">Resume</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================
+       Project Case Study Modal
+       =================================================================== -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <span class="project-category" id="modal-category"></span>
+          <h3 class="modal-title" id="modal-title"></h3>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-section">
+        <h4>Problem &amp; Vision</h4>
+        <p id="modal-problem"></p>
+      </div>
+
+      <div class="modal-section">
+        <h4>Engineering Approach</h4>
+        <p id="modal-approach"></p>
+      </div>
+
+      <div class="modal-section">
+        <h4>Key Capabilities</h4>
+        <ul class="project-highlights" id="modal-highlights"></ul>
+      </div>
+
+      <div class="modal-section">
+        <h4>Technology Stack</h4>
+        <div class="project-stack" id="modal-stack"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
